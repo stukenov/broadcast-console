@@ -5,7 +5,8 @@ on:
   pull_request:
 jobs:
   build:
-    runs-on: ubuntu-latest
+    # Ruby 3.2.3 has no prebuilt binary on newer images.
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - uses: ruby/setup-ruby@v1
